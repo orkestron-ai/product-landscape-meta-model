@@ -50,6 +50,27 @@ models a task touches.
 
 ---
 
+## Core model
+
+PLMM frames the enterprise as a single chain of context, from the whole
+landscape down to a single product's full-context model:
+
+```text
+Enterprise Landscape  →  PLMM  →  Product  →  AISMM
+```
+
+Everything in PLMM is expressed with five core entities:
+
+| Entity | What it represents |
+|--------|--------------------|
+| **Product** | A business/technical asset in the landscape (identity, lifecycle, ownership). |
+| **Product Relationship** | A typed edge between products — dependency, integration, event or data flow. |
+| **Capability** | A business capability, mapped to the product(s) that own or share it. |
+| **Cross-Product Process** | A process that spans several products and the models it needs. |
+| **AISMM Reference** | A federation link from a product into its own AISMM model. |
+
+---
+
 ## PLMM and AISMM
 
 PLMM does not replace AISMM — it **federates** it.
@@ -119,8 +140,8 @@ questions about the landscape. Layers are folders; each holds one or more
 | 02 | [Product Relationships](./02-relationships/product-relationships.layer.md) | How do products depend on, integrate with and feed each other? |
 | 03 | [Capability Landscape](./03-capabilities/capability-landscape.layer.md) | Which product owns which capability; what is shared? |
 | 04 | [Cross-Product Processes](./04-processes/cross-product-processes.layer.md) | Which products and AISMM models does a process span? |
-| 05 | [Operations](./05-operations/operations.layer.md) | Where products run, how they're monitored and recovered? |
-| 06 | [Governance](./06-governance/governance.layer.md) | Who is accountable; what risk and compliance applies? |
+| 05 | [Operations](./05-operations/operations.layer.md) | Where each product runs (hosting, FQDN, VLAN), how it's monitored, backed up, and its SLA? |
+| 06 | [Governance](./06-governance/governance.layer.md) | Who is accountable (Product / Business / Engineering Owner); what risk and compliance applies? |
 | 07 | [AISMM Federation](./07-federation/aismm-federation.layer.md) | Which AISMM belongs to a product; what is exposed? |
 | 08 | [Change & Evolution](./08-change/change-evolution.layer.md) | What changed across the landscape; what replaced what? |
 | 09 | [Consistency & Trust](./09-consistency/consistency-trust.layer.md) | Is information verified; what is its source and coverage? |
@@ -214,5 +235,8 @@ proposals are welcome via issues and pull requests.
 
 Licensed under the [Apache License 2.0](./LICENSE). See [NOTICE](./NOTICE).
 
-Part of the [Orkestron](https://github.com/orkestron-ai) ecosystem ·
-[orkestron.ai](https://orkestron.ai/)
+Part of the [Orkestron](https://github.com/orkestron-ai) ecosystem: PLMM is the
+landscape-level model that complements
+[AISMM](https://github.com/orkestron-ai/software-meta-model) (per product) and
+feeds [Full-Context Development (FCD)](https://github.com/orkestron-ai/full-context-development).
+· [orkestron.ai](https://orkestron.ai/)
